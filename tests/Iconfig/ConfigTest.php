@@ -23,7 +23,7 @@ class ConfigTest extends \PHPUnit_Framework_Testcase
 			'host' => 'localhost',
 			'database' => 'caliber',
 			'username' => 'root',
-			'password' => 'bossboss',
+			'password' => 'secret',
 			'charset' => 'utf8',
 			'collation' => 'utf8_unicode_ci',
 			'prefix' => 'cb_',
